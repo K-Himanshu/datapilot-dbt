@@ -1,0 +1,47 @@
+# This is the project configuration of RWDE.
+name: "datapilot_dbt"
+version: "1.0.0"
+
+config-version: 2
+vars:
+  environment: 'NA'
+  tp_source_catalog: 'dbt_db'
+
+
+profile: "datapilot_dbt"
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  datapilot_dbt:
+    tp-bronze:
+      +materialized: table
+      +schema: tp
+      base:
+        +materialized: view
+        +schema: tp_base
+    unstruct-bronze:
+      +materialized: table
+      +schema: unstruct_bz
+
+    cdm-silver:
+      +materialized: table
+      +schema: silver
+    cdm-gold:
+      +materialized: view
+      +schema: gold
+
+seeds:
+  datapilot_dbt:
+    unstructured-data:
+      +schema: lookup

@@ -1,0 +1,6 @@
+patient_id,emr_patient_id,ios_patientid,kdw_patientid,g1_practiceid,g2_patientid,g2_publicid,g2_practiceid,dateofbirth,dateofdeath,master_prac_id,medicare_beneficiary_id,sexual_orientation,disability_status_hearing,disability_status_seeing,disability_status_concentration,disability_status_walking,disability_status_grooming,disability_status_userrands,preferred_language
+f1a2b3c4-1111-4a2b-8c9d-aaaabbbb0001,EMR0001,,,,60001,EMR0001,1502,1965-04-12T00:00:00.000-07:00,,MP001A,,Heterosexual,,,,,,English
+f1a2b3c4-2222-4a2b-8c9d-aaaabbbb0002,EMR0002,,,,60002,EMR0002,1502,1978-09-30T00:00:00.000-07:00,,MP001A,8H7K2L9M,Prefer not to say,,,,,,English
+f1a2b3c4-3333-4a2b-8c9d-aaaabbbb0003,EMR0003,,,,60003,EMR0003,1502,1949-01-05T00:00:00.000-08:00,2021-12-11T00:00:00.000-08:00,MP001A,,Bisexual,,,,,,English
+f1a2b3c4-4444-4a2b-8c9d-aaaabbbb0004,EMR0004,,,,60004,EMR0004,1502,1986-06-22T00:00:00.000-07:00,,MP001A,,Heterosexual,,,,,,Spanish
+f1a2b3c4-5555-4a2b-8c9d-aaaabbbb0005,EMR0005,,,,60005,EMR0005,1502,1937-11-18T00:00:00.000-08:00,,MP001A,7X9P2Q4R,Gay,,,,,,English

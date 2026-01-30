@@ -1,0 +1,13 @@
+sources:
+  - name: tp_source_snowflake
+    database: "{{ var('tp_source_catalog')}}"
+    schema: genomic_schema
+    tables:
+      - name: PATIENTS
+        tests:
+          - not_empty:
+              severity: warn
+      - name: PATIENT_TOXICITY
+        tests:
+          - not_empty:
+              severity: warn
